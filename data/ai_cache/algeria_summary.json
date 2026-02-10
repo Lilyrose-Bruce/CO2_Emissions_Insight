@@ -1,0 +1,11 @@
+{
+  "country": "Algeria",
+  "summary": "The current CO2 emissions forecast in Algeria is 172.73 million metric tons, and the population is estimated to be at an estimated population of 1.7 million. This is a significant increase over the previous estimate of 172 million tons, which was based on a population of 1.4 million. The current estimate of CO2 emissions in Algeria is about 172 million tonnes, and the area of the country is estimated at 172 million hectares.",
+  "timestamp": "2026-02-07T14:33:20.427157",
+  "forecast": 172.73407159467035,
+  "features": [
+    "transportation_mt",
+    "area_km2",
+    "population"
+  ]
+}

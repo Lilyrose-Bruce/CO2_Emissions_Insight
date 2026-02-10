@@ -1,0 +1,1027 @@
+country,feature,abs_shap
+Algeria,transportation_mt,46.61705306620769
+Algeria,area_km2,19.095368432826767
+Algeria,population,18.986759388570746
+Algeria,total_co2_emission_excluding_lucf_mt,18.62472089720756
+Algeria,energy_mt,18.00103306007411
+Algeria,building_mt,14.284289167406454
+Algeria,electricity_heat_mt,11.931332314609213
+Algeria,land_use_change_and_forestry_mt,5.143481363374491
+Algeria,fugitive_emissions_mt,1.8462223447059054
+Algeria,year,1.7834951803082237
+Algeria,other_fuel_combustion_mt,1.3693987408018742
+Algeria,code,1.0370807445827253
+Algeria,manufacturing_construction_mt,0.8622634463078702
+Algeria,sub_region,0.5488335078218006
+Algeria,industrial_processes_mt,0.2608600122035963
+Algeria,bunker_fuels_mt,0.10325624897044766
+Algeria,gdp_per_capita_usd,0.08301258151446063
+Algeria,gdp_per_capita_ppp_usd,0.07027672847052562
+Algeria,fugitive_imputed,0.0
+Angola,land_use_change_and_forestry_mt,29.105248503813737
+Angola,population,25.87537673244645
+Angola,area_km2,16.92331554923483
+Angola,transportation_mt,2.4030078733860925
+Angola,total_co2_emission_excluding_lucf_mt,1.62795941802079
+Angola,industrial_processes_mt,1.2458138435485187
+Angola,energy_mt,0.6923067849357905
+Angola,sub_region,0.5525875921974966
+Angola,other_fuel_combustion_mt,0.5065734356382913
+Angola,fugitive_emissions_mt,0.41335949596833715
+Angola,year,0.3750560766497995
+Angola,electricity_heat_mt,0.3475978678663432
+Angola,manufacturing_construction_mt,0.2872644053281071
+Angola,building_mt,0.17245285219990367
+Angola,code,0.15639688953000586
+Angola,bunker_fuels_mt,0.13747195424120492
+Angola,gdp_per_capita_usd,0.08814580532989567
+Angola,gdp_per_capita_ppp_usd,0.032832484651538985
+Angola,fugitive_imputed,0.0
+Benin,population,8.221636315827919
+Benin,area_km2,3.7465469160657903
+Benin,energy_mt,2.6922402703948713
+Benin,total_co2_emission_excluding_lucf_mt,2.5767917713991966
+Benin,electricity_heat_mt,2.174790264812803
+Benin,land_use_change_and_forestry_mt,1.1145685899976525
+Benin,transportation_mt,1.017876557192811
+Benin,building_mt,0.9933926984755878
+Benin,fugitive_emissions_mt,0.7261559672933071
+Benin,sub_region,0.4995984068882437
+Benin,manufacturing_construction_mt,0.37149641721845456
+Benin,year,0.12027906843630869
+Benin,other_fuel_combustion_mt,0.09376444425376274
+Benin,industrial_processes_mt,0.08692617406763475
+Benin,code,0.07350363467770876
+Benin,gdp_per_capita_ppp_usd,0.03255074245023176
+Benin,gdp_per_capita_usd,0.02034175859901855
+Benin,bunker_fuels_mt,0.0028232282233860433
+Benin,fugitive_imputed,0.0
+Botswana,land_use_change_and_forestry_mt,29.277321951985943
+Botswana,population,7.824720527356649
+Botswana,area_km2,3.4572424653886356
+Botswana,total_co2_emission_excluding_lucf_mt,2.2859499984936202
+Botswana,energy_mt,2.242859232950165
+Botswana,electricity_heat_mt,1.716562129973586
+Botswana,transportation_mt,1.3189296816499776
+Botswana,building_mt,0.8562597021527624
+Botswana,fugitive_emissions_mt,0.7229138166326448
+Botswana,industrial_processes_mt,0.6353834954516727
+Botswana,other_fuel_combustion_mt,0.6043241311035262
+Botswana,gdp_per_capita_ppp_usd,0.2703609412742101
+Botswana,manufacturing_construction_mt,0.2296089709146751
+Botswana,code,0.2046728573434454
+Botswana,year,0.17105201025594172
+Botswana,bunker_fuels_mt,0.1551291110405479
+Botswana,gdp_per_capita_usd,0.12664979819595754
+Botswana,sub_region,0.03281036145224107
+Botswana,fugitive_imputed,0.0
+Burkina Faso,land_use_change_and_forestry_mt,10.409818465689895
+Burkina Faso,population,7.8775839192894
+Burkina Faso,area_km2,3.378665755363418
+Burkina Faso,energy_mt,2.834632235240127
+Burkina Faso,total_co2_emission_excluding_lucf_mt,2.6989010393779793
+Burkina Faso,electricity_heat_mt,2.1322695880438958
+Burkina Faso,transportation_mt,0.8684917354404994
+Burkina Faso,building_mt,0.8049003076520087
+Burkina Faso,fugitive_emissions_mt,0.7435081920640854
+Burkina Faso,gdp_per_capita_usd,0.5515867395401665
+Burkina Faso,gdp_per_capita_ppp_usd,0.38959447369336053
+Burkina Faso,manufacturing_construction_mt,0.18538342084221693
+Burkina Faso,year,0.1674117854352456
+Burkina Faso,code,0.16082296841580804
+Burkina Faso,other_fuel_combustion_mt,0.13365545769361536
+Burkina Faso,industrial_processes_mt,0.08399487444958746
+Burkina Faso,bunker_fuels_mt,0.032461503093575934
+Burkina Faso,sub_region,0.015975999713142907
+Burkina Faso,fugitive_imputed,0.0
+Burundi,population,8.252125053240215
+Burundi,land_use_change_and_forestry_mt,8.116585413434017
+Burundi,transportation_mt,6.302832792853791
+Burundi,area_km2,3.554017183719811
+Burundi,energy_mt,3.1602249727347544
+Burundi,total_co2_emission_excluding_lucf_mt,3.027929157014981
+Burundi,electricity_heat_mt,1.9495568001114398
+Burundi,sub_region,0.9920158903489482
+Burundi,fugitive_emissions_mt,0.8618751938992015
+Burundi,building_mt,0.6482435734423954
+Burundi,gdp_per_capita_ppp_usd,0.24458490418493514
+Burundi,manufacturing_construction_mt,0.18556959992691646
+Burundi,industrial_processes_mt,0.15521437731048687
+Burundi,code,0.13859227966693652
+Burundi,other_fuel_combustion_mt,0.11212172171299283
+Burundi,year,0.10948472963405986
+Burundi,bunker_fuels_mt,0.0950534643769735
+Burundi,gdp_per_capita_usd,0.0673635218927575
+Burundi,fugitive_imputed,0.0
+Cabo Verde,land_use_change_and_forestry_mt,10.46649042291544
+Cabo Verde,population,10.141763890853296
+Cabo Verde,transportation_mt,6.175387010366187
+Cabo Verde,area_km2,3.4191828828656283
+Cabo Verde,total_co2_emission_excluding_lucf_mt,3.331390396472058
+Cabo Verde,energy_mt,3.238282138665506
+Cabo Verde,electricity_heat_mt,1.843538171679777
+Cabo Verde,fugitive_emissions_mt,0.9230722031445112
+Cabo Verde,building_mt,0.7253530821056203
+Cabo Verde,manufacturing_construction_mt,0.23866152976018082
+Cabo Verde,industrial_processes_mt,0.17848881947500103
+Cabo Verde,gdp_per_capita_ppp_usd,0.13778997864175835
+Cabo Verde,other_fuel_combustion_mt,0.1236832083667529
+Cabo Verde,code,0.12135762966383634
+Cabo Verde,year,0.10222095880907091
+Cabo Verde,sub_region,0.0696761000023874
+Cabo Verde,bunker_fuels_mt,0.05520982900854051
+Cabo Verde,gdp_per_capita_usd,0.029462616437058387
+Cabo Verde,fugitive_imputed,0.0
+Cameroon,land_use_change_and_forestry_mt,17.72383889935193
+Cameroon,population,6.796113071286775
+Cameroon,area_km2,3.451036470695174
+Cameroon,total_co2_emission_excluding_lucf_mt,2.2528210572030427
+Cameroon,electricity_heat_mt,1.886593564240008
+Cameroon,energy_mt,1.8802922147269452
+Cameroon,sub_region,0.9121823335650033
+Cameroon,gdp_per_capita_usd,0.7412704080777849
+Cameroon,building_mt,0.6826925565254319
+Cameroon,fugitive_emissions_mt,0.35094847061767115
+Cameroon,year,0.31562231075365577
+Cameroon,manufacturing_construction_mt,0.25712345257635055
+Cameroon,other_fuel_combustion_mt,0.23720197660327813
+Cameroon,industrial_processes_mt,0.10638347120053367
+Cameroon,gdp_per_capita_ppp_usd,0.08521492556866482
+Cameroon,code,0.06883252994948634
+Cameroon,transportation_mt,0.04632948381578899
+Cameroon,bunker_fuels_mt,0.027939664070195252
+Cameroon,fugitive_imputed,0.0
+Central African Republic,population,8.149357706497257
+Central African Republic,transportation_mt,5.417079377070249
+Central African Republic,area_km2,3.4029017392072647
+Central African Republic,energy_mt,3.067725158720853
+Central African Republic,total_co2_emission_excluding_lucf_mt,2.981674737629419
+Central African Republic,electricity_heat_mt,1.895918101843078
+Central African Republic,land_use_change_and_forestry_mt,1.2410929250971336
+Central African Republic,sub_region,0.9859115170629579
+Central African Republic,building_mt,0.8040243809145151
+Central African Republic,fugitive_emissions_mt,0.6916258240786041
+Central African Republic,manufacturing_construction_mt,0.28790959393527144
+Central African Republic,gdp_per_capita_ppp_usd,0.27424398573185277
+Central African Republic,industrial_processes_mt,0.17544832634908744
+Central African Republic,code,0.10964217392511122
+Central African Republic,year,0.10890240521155571
+Central African Republic,other_fuel_combustion_mt,0.08561025163159759
+Central African Republic,bunker_fuels_mt,0.06853195236442768
+Central African Republic,gdp_per_capita_usd,0.05621785684369418
+Central African Republic,fugitive_imputed,0.0
+Chad,population,29.238006943478357
+Chad,area_km2,16.30583550165846
+Chad,land_use_change_and_forestry_mt,10.56687502670548
+Chad,transportation_mt,4.7916807518168785
+Chad,total_co2_emission_excluding_lucf_mt,2.4786709146973713
+Chad,energy_mt,2.3677011811370448
+Chad,electricity_heat_mt,1.3824416420852914
+Chad,sub_region,0.652378161963267
+Chad,building_mt,0.56254393224247
+Chad,fugitive_emissions_mt,0.38665625903052087
+Chad,gdp_per_capita_usd,0.38310058658777657
+Chad,gdp_per_capita_ppp_usd,0.3753220326160696
+Chad,code,0.30326415178958993
+Chad,manufacturing_construction_mt,0.22310284196659116
+Chad,other_fuel_combustion_mt,0.18674734179695862
+Chad,industrial_processes_mt,0.15614501530368366
+Chad,bunker_fuels_mt,0.09006777953728488
+Chad,year,0.005937104911531227
+Chad,fugitive_imputed,0.0
+Comoros,land_use_change_and_forestry_mt,10.280530382339785
+Comoros,population,9.040558356124189
+Comoros,transportation_mt,6.3254522145322705
+Comoros,area_km2,3.480801408935244
+Comoros,total_co2_emission_excluding_lucf_mt,3.302055872920539
+Comoros,energy_mt,3.2316886292153684
+Comoros,electricity_heat_mt,1.8740029781190266
+Comoros,sub_region,0.9769466738950593
+Comoros,fugitive_emissions_mt,0.906419458102088
+Comoros,building_mt,0.6505557343846142
+Comoros,manufacturing_construction_mt,0.2516667075529932
+Comoros,industrial_processes_mt,0.1717473509446207
+Comoros,gdp_per_capita_ppp_usd,0.13887408286505795
+Comoros,code,0.1206595659032852
+Comoros,other_fuel_combustion_mt,0.12012166111049699
+Comoros,year,0.09918194138020738
+Comoros,bunker_fuels_mt,0.08060543560061471
+Comoros,gdp_per_capita_usd,0.06369539187484899
+Comoros,fugitive_imputed,0.0
+Cote d'Ivoire,land_use_change_and_forestry_mt,13.960639366533336
+Cote d'Ivoire,population,7.408330906928607
+Cote d'Ivoire,area_km2,3.2761526675079584
+Cote d'Ivoire,total_co2_emission_excluding_lucf_mt,2.3796736100750593
+Cote d'Ivoire,electricity_heat_mt,1.9424281133754144
+Cote d'Ivoire,energy_mt,1.9339982942651128
+Cote d'Ivoire,transportation_mt,0.7975395797452075
+Cote d'Ivoire,fugitive_emissions_mt,0.7046958268906747
+Cote d'Ivoire,building_mt,0.5770223139146022
+Cote d'Ivoire,gdp_per_capita_usd,0.42582676796010976
+Cote d'Ivoire,industrial_processes_mt,0.2867424710583267
+Cote d'Ivoire,gdp_per_capita_ppp_usd,0.28375652577979205
+Cote d'Ivoire,other_fuel_combustion_mt,0.2639666975615637
+Cote d'Ivoire,year,0.24003167820403634
+Cote d'Ivoire,code,0.23436836706978892
+Cote d'Ivoire,manufacturing_construction_mt,0.16189462725141615
+Cote d'Ivoire,sub_region,0.08600185886510492
+Cote d'Ivoire,bunker_fuels_mt,0.05781290507912066
+Cote d'Ivoire,fugitive_imputed,0.0
+Democratic Republic of Congo,population,214.0641161174905
+Democratic Republic of Congo,area_km2,213.6757654706088
+Democratic Republic of Congo,land_use_change_and_forestry_mt,138.847217463
+Democratic Republic of Congo,transportation_mt,2.238316896195747
+Democratic Republic of Congo,sub_region,1.9462644767257948
+Democratic Republic of Congo,energy_mt,1.7222281015987908
+Democratic Republic of Congo,total_co2_emission_excluding_lucf_mt,1.5791990673502914
+Democratic Republic of Congo,electricity_heat_mt,1.4768749167228998
+Democratic Republic of Congo,year,0.5684978399229711
+Democratic Republic of Congo,fugitive_emissions_mt,0.493097556943491
+Democratic Republic of Congo,gdp_per_capita_ppp_usd,0.43959793038443484
+Democratic Republic of Congo,industrial_processes_mt,0.4256436870359812
+Democratic Republic of Congo,code,0.2637308093095059
+Democratic Republic of Congo,building_mt,0.2633860378829475
+Democratic Republic of Congo,manufacturing_construction_mt,0.22396826118442126
+Democratic Republic of Congo,gdp_per_capita_usd,0.1393559721849806
+Democratic Republic of Congo,other_fuel_combustion_mt,0.07310785218699191
+Democratic Republic of Congo,bunker_fuels_mt,0.017961381099728443
+Democratic Republic of Congo,fugitive_imputed,0.0
+Djibouti,land_use_change_and_forestry_mt,10.259620849414063
+Djibouti,population,8.999154691107583
+Djibouti,transportation_mt,6.327726866402177
+Djibouti,area_km2,3.4848113685446513
+Djibouti,total_co2_emission_excluding_lucf_mt,3.2859282612806964
+Djibouti,energy_mt,3.22379974974033
+Djibouti,electricity_heat_mt,1.911825241616388
+Djibouti,sub_region,0.976827811912217
+Djibouti,fugitive_emissions_mt,0.907959802481558
+Djibouti,building_mt,0.6303315324326514
+Djibouti,manufacturing_construction_mt,0.2410479473844301
+Djibouti,industrial_processes_mt,0.1956834590858534
+Djibouti,gdp_per_capita_ppp_usd,0.14215336103213302
+Djibouti,code,0.11617912059058956
+Djibouti,other_fuel_combustion_mt,0.11286780564200627
+Djibouti,year,0.09526489178430514
+Djibouti,gdp_per_capita_usd,0.03164164833888208
+Djibouti,bunker_fuels_mt,0.006535746817459463
+Djibouti,fugitive_imputed,0.0
+Egypt,population,62.67983196666626
+Egypt,transportation_mt,32.175899049153735
+Egypt,total_co2_emission_excluding_lucf_mt,29.650719757100887
+Egypt,energy_mt,27.73308960871647
+Egypt,electricity_heat_mt,22.123935310959137
+Egypt,area_km2,15.362267879897233
+Egypt,building_mt,8.58747077232376
+Egypt,fugitive_emissions_mt,6.394040839910876
+Egypt,sub_region,5.616985574399681
+Egypt,land_use_change_and_forestry_mt,3.8161544199732784
+Egypt,gdp_per_capita_ppp_usd,3.7801394500306817
+Egypt,industrial_processes_mt,3.419838274827596
+Egypt,year,1.6478040852562914
+Egypt,manufacturing_construction_mt,1.1316430728428253
+Egypt,code,0.6876788111313257
+Egypt,bunker_fuels_mt,0.24247027123187234
+Egypt,other_fuel_combustion_mt,0.21828699366516693
+Egypt,gdp_per_capita_usd,0.06330769877742616
+Egypt,fugitive_imputed,0.0
+Equatorial Guinea,population,8.387644891793263
+Equatorial Guinea,transportation_mt,6.070394119043779
+Equatorial Guinea,land_use_change_and_forestry_mt,4.897291619717116
+Equatorial Guinea,area_km2,3.546330637890754
+Equatorial Guinea,energy_mt,2.779235953686109
+Equatorial Guinea,total_co2_emission_excluding_lucf_mt,2.5156674812180033
+Equatorial Guinea,electricity_heat_mt,1.7489978044828511
+Equatorial Guinea,sub_region,1.0298683923957046
+Equatorial Guinea,fugitive_emissions_mt,0.7330871881602676
+Equatorial Guinea,building_mt,0.6706428576396198
+Equatorial Guinea,gdp_per_capita_ppp_usd,0.2791186852556287
+Equatorial Guinea,industrial_processes_mt,0.14671962940153208
+Equatorial Guinea,bunker_fuels_mt,0.12874039753498437
+Equatorial Guinea,year,0.12131398103492681
+Equatorial Guinea,manufacturing_construction_mt,0.11137462763502298
+Equatorial Guinea,other_fuel_combustion_mt,0.0867519358769035
+Equatorial Guinea,code,0.050840261813376246
+Equatorial Guinea,gdp_per_capita_usd,0.024727446274218894
+Equatorial Guinea,fugitive_imputed,0.0
+Eritrea,land_use_change_and_forestry_mt,9.935006142459104
+Eritrea,population,8.497866563224187
+Eritrea,transportation_mt,6.190575677526894
+Eritrea,area_km2,3.4882212257012117
+Eritrea,energy_mt,3.1884841393970453
+Eritrea,total_co2_emission_excluding_lucf_mt,3.1650971040606297
+Eritrea,electricity_heat_mt,1.8252319143537836
+Eritrea,sub_region,0.9911167462227484
+Eritrea,fugitive_emissions_mt,0.9068352621301408
+Eritrea,building_mt,0.6360186108911149
+Eritrea,gdp_per_capita_ppp_usd,0.2205079541395579
+Eritrea,manufacturing_construction_mt,0.2057787998151798
+Eritrea,code,0.18850436404462623
+Eritrea,industrial_processes_mt,0.18196448028812937
+Eritrea,other_fuel_combustion_mt,0.1182512441562441
+Eritrea,year,0.1059613091926595
+Eritrea,bunker_fuels_mt,0.05845540219686427
+Eritrea,gdp_per_capita_usd,0.03691216639153026
+Eritrea,fugitive_imputed,0.0
+Eswatini,population,10.28295822784102
+Eswatini,land_use_change_and_forestry_mt,10.148602059470932
+Eswatini,transportation_mt,6.254965811982419
+Eswatini,area_km2,3.4076657632389846
+Eswatini,total_co2_emission_excluding_lucf_mt,3.2496996535710454
+Eswatini,energy_mt,3.232380172034779
+Eswatini,electricity_heat_mt,1.895275584841529
+Eswatini,fugitive_emissions_mt,0.9098005611581842
+Eswatini,building_mt,0.703362434620364
+Eswatini,code,0.42831582790834694
+Eswatini,gdp_per_capita_ppp_usd,0.18949083572663428
+Eswatini,manufacturing_construction_mt,0.16998348432713403
+Eswatini,industrial_processes_mt,0.169722967261323
+Eswatini,year,0.11098093276640858
+Eswatini,other_fuel_combustion_mt,0.10686945444715017
+Eswatini,sub_region,0.08675786790326885
+Eswatini,bunker_fuels_mt,0.07566586178184403
+Eswatini,gdp_per_capita_usd,0.02680372052214504
+Eswatini,fugitive_imputed,0.0
+Ethiopia,population,30.377412138930463
+Ethiopia,area_km2,20.76977015035539
+Ethiopia,land_use_change_and_forestry_mt,8.866595104685354
+Ethiopia,sub_region,5.198469657933965
+Ethiopia,electricity_heat_mt,2.7859398573921585
+Ethiopia,energy_mt,2.44652242628163
+Ethiopia,total_co2_emission_excluding_lucf_mt,2.264096277339268
+Ethiopia,fugitive_emissions_mt,1.9684822470431875
+Ethiopia,manufacturing_construction_mt,0.9294020422626756
+Ethiopia,building_mt,0.7574396514470907
+Ethiopia,code,0.6151939355735098
+Ethiopia,bunker_fuels_mt,0.3689968238172044
+Ethiopia,year,0.3437269335649111
+Ethiopia,transportation_mt,0.333034230482596
+Ethiopia,industrial_processes_mt,0.16530137922424426
+Ethiopia,gdp_per_capita_ppp_usd,0.1561398764876329
+Ethiopia,gdp_per_capita_usd,0.1373300905217252
+Ethiopia,other_fuel_combustion_mt,0.03121674517186117
+Ethiopia,fugitive_imputed,0.0
+Gabon,population,9.11521358000382
+Gabon,transportation_mt,5.941425752060703
+Gabon,land_use_change_and_forestry_mt,4.232907149589252
+Gabon,area_km2,3.3015087334821267
+Gabon,energy_mt,2.6088628117266563
+Gabon,total_co2_emission_excluding_lucf_mt,2.3616663872235524
+Gabon,electricity_heat_mt,1.7543579524564972
+Gabon,sub_region,1.0386153115702108
+Gabon,building_mt,0.5956756480645421
+Gabon,fugitive_emissions_mt,0.3464065265447667
+Gabon,gdp_per_capita_ppp_usd,0.3372276185105026
+Gabon,bunker_fuels_mt,0.3295768589941175
+Gabon,industrial_processes_mt,0.15551063219301495
+Gabon,manufacturing_construction_mt,0.1479556781289557
+Gabon,year,0.14083425949006143
+Gabon,code,0.07676800878539325
+Gabon,other_fuel_combustion_mt,0.06885573946289393
+Gabon,gdp_per_capita_usd,0.02861185044546649
+Gabon,fugitive_imputed,0.0
+Gambia,land_use_change_and_forestry_mt,10.057921463321827
+Gambia,population,9.630413433715724
+Gambia,transportation_mt,6.10509114588917
+Gambia,area_km2,3.4202805838391925
+Gambia,total_co2_emission_excluding_lucf_mt,3.246288645736371
+Gambia,energy_mt,3.242848658605755
+Gambia,electricity_heat_mt,1.8380643588753705
+Gambia,fugitive_emissions_mt,0.9080974442119442
+Gambia,building_mt,0.7255872509271951
+Gambia,code,0.2622681412854248
+Gambia,manufacturing_construction_mt,0.18199826102342057
+Gambia,gdp_per_capita_ppp_usd,0.16588734843277278
+Gambia,industrial_processes_mt,0.16365709375152618
+Gambia,other_fuel_combustion_mt,0.16131486956559152
+Gambia,year,0.10648054985108085
+Gambia,sub_region,0.07226291131725399
+Gambia,bunker_fuels_mt,0.06777340422181018
+Gambia,gdp_per_capita_usd,0.033015096589764044
+Gambia,fugitive_imputed,0.0
+Ghana,land_use_change_and_forestry_mt,12.140835891716469
+Ghana,population,7.822145793928169
+Ghana,transportation_mt,4.4835260365265235
+Ghana,area_km2,3.4190701485547454
+Ghana,total_co2_emission_excluding_lucf_mt,2.551579684298225
+Ghana,energy_mt,2.088492497970886
+Ghana,electricity_heat_mt,1.9199124220948562
+Ghana,manufacturing_construction_mt,1.620866054706953
+Ghana,fugitive_emissions_mt,1.1083180747099808
+Ghana,building_mt,1.081273603601782
+Ghana,sub_region,0.7219239293601882
+Ghana,other_fuel_combustion_mt,0.34569078038576667
+Ghana,industrial_processes_mt,0.2536339743715841
+Ghana,code,0.15311625048374786
+Ghana,year,0.11489222963176114
+Ghana,gdp_per_capita_usd,0.07522187510837663
+Ghana,gdp_per_capita_ppp_usd,0.037021431414285266
+Ghana,bunker_fuels_mt,0.013802872253971449
+Ghana,fugitive_imputed,0.0
+Guinea,population,8.440359776582648
+Guinea,area_km2,3.489838811072856
+Guinea,energy_mt,3.0619604805398737
+Guinea,total_co2_emission_excluding_lucf_mt,2.848627932843098
+Guinea,transportation_mt,2.780109598740322
+Guinea,electricity_heat_mt,2.081965106438453
+Guinea,building_mt,0.8589560424186281
+Guinea,fugitive_emissions_mt,0.7287844437711465
+Guinea,land_use_change_and_forestry_mt,0.7131536606657027
+Guinea,manufacturing_construction_mt,0.5014787698414799
+Guinea,industrial_processes_mt,0.25764357930958187
+Guinea,sub_region,0.17691370005962806
+Guinea,gdp_per_capita_ppp_usd,0.15328739314569095
+Guinea,year,0.11062860595411317
+Guinea,other_fuel_combustion_mt,0.10395049814018724
+Guinea,code,0.1035880921914577
+Guinea,gdp_per_capita_usd,0.03111047216040788
+Guinea,bunker_fuels_mt,0.029693636962653425
+Guinea,fugitive_imputed,0.0
+Guinea-Bissau,land_use_change_and_forestry_mt,9.738949584631788
+Guinea-Bissau,population,9.587824958974474
+Guinea-Bissau,transportation_mt,6.092618659307944
+Guinea-Bissau,area_km2,3.427264082362285
+Guinea-Bissau,energy_mt,3.250643064365583
+Guinea-Bissau,total_co2_emission_excluding_lucf_mt,3.232394095345265
+Guinea-Bissau,electricity_heat_mt,1.8868907391816865
+Guinea-Bissau,fugitive_emissions_mt,0.8892261943540688
+Guinea-Bissau,building_mt,0.7239592680909261
+Guinea-Bissau,manufacturing_construction_mt,0.21269016539609464
+Guinea-Bissau,gdp_per_capita_ppp_usd,0.19833824718801452
+Guinea-Bissau,industrial_processes_mt,0.17206915305388595
+Guinea-Bissau,year,0.11362124184267373
+Guinea-Bissau,other_fuel_combustion_mt,0.11013498334020444
+Guinea-Bissau,code,0.10741128348648393
+Guinea-Bissau,bunker_fuels_mt,0.08122142915554359
+Guinea-Bissau,sub_region,0.07412757994171443
+Guinea-Bissau,gdp_per_capita_usd,0.051817536116510236
+Guinea-Bissau,fugitive_imputed,0.0
+Kenya,population,23.627168517031254
+Kenya,area_km2,17.390353723820123
+Kenya,land_use_change_and_forestry_mt,6.18959803240156
+Kenya,sub_region,5.672876553521566
+Kenya,transportation_mt,4.90798173345786
+Kenya,electricity_heat_mt,3.762513081397947
+Kenya,energy_mt,3.2206410049713807
+Kenya,total_co2_emission_excluding_lucf_mt,2.7138508558993952
+Kenya,fugitive_emissions_mt,2.119120239432086
+Kenya,other_fuel_combustion_mt,1.7849560021280968
+Kenya,code,1.253545617848158
+Kenya,building_mt,0.9401058113024373
+Kenya,gdp_per_capita_ppp_usd,0.5074139071398384
+Kenya,gdp_per_capita_usd,0.43337190616732796
+Kenya,manufacturing_construction_mt,0.34781023168247654
+Kenya,bunker_fuels_mt,0.28554250509574863
+Kenya,industrial_processes_mt,0.19395094888493078
+Kenya,year,0.1383677609851232
+Kenya,fugitive_imputed,0.0
+Lesotho,land_use_change_and_forestry_mt,9.985818146024435
+Lesotho,population,9.554352552736521
+Lesotho,transportation_mt,6.001258014220093
+Lesotho,area_km2,3.4327550937538827
+Lesotho,energy_mt,3.1008541729035883
+Lesotho,total_co2_emission_excluding_lucf_mt,2.9610311120084774
+Lesotho,electricity_heat_mt,1.9041598278208738
+Lesotho,fugitive_emissions_mt,0.8835220535601668
+Lesotho,building_mt,0.6859493793332648
+Lesotho,industrial_processes_mt,0.1906529209079478
+Lesotho,gdp_per_capita_ppp_usd,0.1613956798706522
+Lesotho,year,0.12251516565365062
+Lesotho,other_fuel_combustion_mt,0.12014296709656264
+Lesotho,manufacturing_construction_mt,0.10817309572579992
+Lesotho,bunker_fuels_mt,0.09346964058132472
+Lesotho,code,0.08341586381760256
+Lesotho,sub_region,0.08185662201753378
+Lesotho,gdp_per_capita_usd,0.05086606344955574
+Lesotho,fugitive_imputed,0.0
+Liberia,population,9.199670659944333
+Liberia,transportation_mt,5.185497177751755
+Liberia,area_km2,3.470492531376124
+Liberia,energy_mt,3.06523454453025
+Liberia,total_co2_emission_excluding_lucf_mt,2.9088291696080977
+Liberia,electricity_heat_mt,1.852270080783401
+Liberia,land_use_change_and_forestry_mt,1.0629509449093895
+Liberia,building_mt,0.897366777273581
+Liberia,fugitive_emissions_mt,0.6926319608846098
+Liberia,gdp_per_capita_ppp_usd,0.2384102117954323
+Liberia,manufacturing_construction_mt,0.1840797993732152
+Liberia,industrial_processes_mt,0.13583058183089936
+Liberia,year,0.1254378500876343
+Liberia,sub_region,0.10964739410980351
+Liberia,other_fuel_combustion_mt,0.09537637425294633
+Liberia,code,0.07877239856600986
+Liberia,bunker_fuels_mt,0.06516794979585636
+Liberia,gdp_per_capita_usd,0.035645298606646066
+Liberia,fugitive_imputed,0.0
+Libya,population,28.813323502085876
+Libya,transportation_mt,20.308077095844823
+Libya,area_km2,14.92887646446485
+Libya,land_use_change_and_forestry_mt,5.75537442203805
+Libya,energy_mt,5.6617518225108325
+Libya,electricity_heat_mt,1.1128275826127159
+Libya,total_co2_emission_excluding_lucf_mt,1.0818541930112786
+Libya,fugitive_emissions_mt,0.6573014759438895
+Libya,gdp_per_capita_ppp_usd,0.4847615153077163
+Libya,building_mt,0.39434780541759745
+Libya,gdp_per_capita_usd,0.28147773501797246
+Libya,manufacturing_construction_mt,0.1937901159359823
+Libya,year,0.13844510387214845
+Libya,other_fuel_combustion_mt,0.13167380031229184
+Libya,sub_region,0.11767581215985956
+Libya,code,0.060164441745291695
+Libya,bunker_fuels_mt,0.05915236871353727
+Libya,industrial_processes_mt,0.015343368866929268
+Libya,fugitive_imputed,0.0
+Madagascar,population,7.71261808799198
+Madagascar,transportation_mt,5.366630761688398
+Madagascar,area_km2,3.397900371294089
+Madagascar,energy_mt,2.977011970221943
+Madagascar,total_co2_emission_excluding_lucf_mt,2.7790150104961957
+Madagascar,electricity_heat_mt,1.841211930157342
+Madagascar,land_use_change_and_forestry_mt,1.7432439590723758
+Madagascar,sub_region,1.1248277167743164
+Madagascar,fugitive_emissions_mt,0.7166642996750671
+Madagascar,building_mt,0.6293861319708882
+Madagascar,gdp_per_capita_ppp_usd,0.2644890539325373
+Madagascar,manufacturing_construction_mt,0.15977830392002187
+Madagascar,industrial_processes_mt,0.15898464993732583
+Madagascar,year,0.15103008033981838
+Madagascar,other_fuel_combustion_mt,0.13489943619592093
+Madagascar,gdp_per_capita_usd,0.06451908435515709
+Madagascar,bunker_fuels_mt,0.06282507359795925
+Madagascar,code,0.04860467509829202
+Madagascar,fugitive_imputed,0.0
+Malawi,population,8.021059269185283
+Malawi,transportation_mt,5.684153347486112
+Malawi,land_use_change_and_forestry_mt,3.825453643137031
+Malawi,area_km2,3.5207577303186373
+Malawi,energy_mt,3.1405070729801747
+Malawi,total_co2_emission_excluding_lucf_mt,2.896800684313424
+Malawi,electricity_heat_mt,1.7881123992924284
+Malawi,sub_region,0.9734960940374185
+Malawi,fugitive_emissions_mt,0.7029142894014876
+Malawi,building_mt,0.6638755553286152
+Malawi,gdp_per_capita_ppp_usd,0.2716773755013817
+Malawi,bunker_fuels_mt,0.23084658995853413
+Malawi,manufacturing_construction_mt,0.16251484494550825
+Malawi,industrial_processes_mt,0.1329030224726436
+Malawi,year,0.12826274153779613
+Malawi,other_fuel_combustion_mt,0.07961828303193215
+Malawi,code,0.06264556698575385
+Malawi,gdp_per_capita_usd,0.04721549222825691
+Malawi,fugitive_imputed,0.0
+Mali,population,29.745006542369794
+Mali,area_km2,15.895657618992132
+Mali,land_use_change_and_forestry_mt,10.446351721560353
+Mali,transportation_mt,5.311279417836266
+Mali,energy_mt,2.6607580690739527
+Mali,total_co2_emission_excluding_lucf_mt,2.35581382600635
+Mali,electricity_heat_mt,1.499605897906237
+Mali,building_mt,0.6755781580710178
+Mali,fugitive_emissions_mt,0.5634647632052899
+Mali,manufacturing_construction_mt,0.20860047563110737
+Mali,other_fuel_combustion_mt,0.19340424953496646
+Mali,gdp_per_capita_ppp_usd,0.1158505453496544
+Mali,year,0.1074291153896642
+Mali,industrial_processes_mt,0.0917689990207964
+Mali,bunker_fuels_mt,0.03912243660646709
+Mali,sub_region,0.02905173542934487
+Mali,gdp_per_capita_usd,0.008335693986856919
+Mali,code,0.007523569491146797
+Mali,fugitive_imputed,0.0
+Mauritania,land_use_change_and_forestry_mt,10.311361372592364
+Mauritania,population,8.857284787772349
+Mauritania,transportation_mt,4.264449590285806
+Mauritania,area_km2,3.280835385680721
+Mauritania,energy_mt,3.22865385079792
+Mauritania,total_co2_emission_excluding_lucf_mt,2.9121295046141373
+Mauritania,electricity_heat_mt,2.0882242726738
+Mauritania,fugitive_emissions_mt,0.8709328776528128
+Mauritania,building_mt,0.8063328468578236
+Mauritania,manufacturing_construction_mt,0.39872508818573804
+Mauritania,other_fuel_combustion_mt,0.30704601944826054
+Mauritania,industrial_processes_mt,0.2256599383982393
+Mauritania,gdp_per_capita_usd,0.1568502824453276
+Mauritania,gdp_per_capita_ppp_usd,0.12036402109470978
+Mauritania,sub_region,0.10652385164105606
+Mauritania,year,0.09808913063798798
+Mauritania,bunker_fuels_mt,0.07990313902694803
+Mauritania,code,0.055941337474635776
+Mauritania,fugitive_imputed,0.0
+Mauritius,land_use_change_and_forestry_mt,9.963656948943417
+Mauritius,population,8.715679474436696
+Mauritius,transportation_mt,5.930928937336625
+Mauritius,area_km2,3.5043941598522963
+Mauritius,energy_mt,2.973214439143925
+Mauritius,total_co2_emission_excluding_lucf_mt,2.6231386280737055
+Mauritius,electricity_heat_mt,1.6571899609971024
+Mauritius,sub_region,0.9759782724285166
+Mauritius,fugitive_emissions_mt,0.8807403806003519
+Mauritius,building_mt,0.5710554835214815
+Mauritius,gdp_per_capita_ppp_usd,0.2829109308521394
+Mauritius,bunker_fuels_mt,0.1872570575518042
+Mauritius,manufacturing_construction_mt,0.1659207639782441
+Mauritius,industrial_processes_mt,0.1331076388342808
+Mauritius,year,0.11407285844201719
+Mauritius,other_fuel_combustion_mt,0.09917621698416952
+Mauritius,code,0.0908064634228443
+Mauritius,gdp_per_capita_usd,0.008652310515199133
+Mauritius,fugitive_imputed,0.0
+Morocco,transportation_mt,23.335450188488096
+Morocco,population,9.360646133041906
+Morocco,energy_mt,8.1333668596255
+Morocco,land_use_change_and_forestry_mt,5.968745647329915
+Morocco,total_co2_emission_excluding_lucf_mt,5.436618382591999
+Morocco,electricity_heat_mt,3.649596770069394
+Morocco,area_km2,2.8163693890522787
+Morocco,fugitive_emissions_mt,0.7813835494699379
+Morocco,manufacturing_construction_mt,0.5204042719714774
+Morocco,gdp_per_capita_ppp_usd,0.4486233728069086
+Morocco,year,0.3551668452951937
+Morocco,other_fuel_combustion_mt,0.3387638834662274
+Morocco,industrial_processes_mt,0.3314561345401216
+Morocco,code,0.19441349173216319
+Morocco,sub_region,0.1696443202147566
+Morocco,bunker_fuels_mt,0.1486833384402477
+Morocco,gdp_per_capita_usd,0.07391191436373239
+Morocco,building_mt,0.05190771978546763
+Morocco,fugitive_imputed,0.0
+Mozambique,land_use_change_and_forestry_mt,33.70558086063402
+Mozambique,population,4.652579650923122
+Mozambique,area_km2,2.9538673831359397
+Mozambique,total_co2_emission_excluding_lucf_mt,2.284210478955813
+Mozambique,energy_mt,2.263615729729513
+Mozambique,electricity_heat_mt,1.8749796634844567
+Mozambique,industrial_processes_mt,1.0834830122128036
+Mozambique,sub_region,0.8790955149088827
+Mozambique,building_mt,0.7711624826527729
+Mozambique,fugitive_emissions_mt,0.6788763197043105
+Mozambique,other_fuel_combustion_mt,0.5687967689798824
+Mozambique,year,0.2857271312465541
+Mozambique,gdp_per_capita_ppp_usd,0.27173767806360766
+Mozambique,manufacturing_construction_mt,0.22027224294865846
+Mozambique,transportation_mt,0.1375892477700169
+Mozambique,code,0.1169963870882475
+Mozambique,bunker_fuels_mt,0.058661655503928316
+Mozambique,gdp_per_capita_usd,0.01993932428712545
+Mozambique,fugitive_imputed,0.0
+Namibia,population,8.594773135954725
+Namibia,energy_mt,3.3565206894280606
+Namibia,area_km2,3.281693125876662
+Namibia,total_co2_emission_excluding_lucf_mt,3.0836315702717734
+Namibia,transportation_mt,2.3794895615917597
+Namibia,electricity_heat_mt,2.300585256543903
+Namibia,land_use_change_and_forestry_mt,1.9297690639930565
+Namibia,building_mt,1.0017351645813475
+Namibia,fugitive_emissions_mt,0.7500518253101714
+Namibia,manufacturing_construction_mt,0.35880385249713226
+Namibia,gdp_per_capita_ppp_usd,0.3324283972621697
+Namibia,sub_region,0.16893393189615682
+Namibia,year,0.15327769713395242
+Namibia,other_fuel_combustion_mt,0.0845427560116438
+Namibia,code,0.07501472474759187
+Namibia,gdp_per_capita_usd,0.07023117918197007
+Namibia,industrial_processes_mt,0.025964034349093102
+Namibia,bunker_fuels_mt,0.022784819808942605
+Namibia,fugitive_imputed,0.0
+Niger,population,29.839020957680166
+Niger,area_km2,15.864395484749052
+Niger,land_use_change_and_forestry_mt,10.166315162427649
+Niger,transportation_mt,5.7121384677656115
+Niger,energy_mt,2.7498289324179646
+Niger,total_co2_emission_excluding_lucf_mt,2.6386250332931893
+Niger,electricity_heat_mt,1.4468745670518988
+Niger,building_mt,0.6528742992521824
+Niger,fugitive_emissions_mt,0.5492057803464802
+Niger,gdp_per_capita_ppp_usd,0.19185412692937764
+Niger,manufacturing_construction_mt,0.17793135705516458
+Niger,other_fuel_combustion_mt,0.1359914865196121
+Niger,code,0.13473857045272022
+Niger,year,0.09608116941358845
+Niger,industrial_processes_mt,0.09472250836190749
+Niger,gdp_per_capita_usd,0.043511425916032444
+Niger,bunker_fuels_mt,0.024320197873315314
+Niger,sub_region,0.014795450479747766
+Niger,fugitive_imputed,0.0
+Nigeria,population,50.33595490838237
+Nigeria,transportation_mt,23.353902438904992
+Nigeria,area_km2,17.21874963050345
+Nigeria,energy_mt,14.388948504978734
+Nigeria,total_co2_emission_excluding_lucf_mt,13.580293975027388
+Nigeria,land_use_change_and_forestry_mt,11.797822543409517
+Nigeria,electricity_heat_mt,6.581992811039574
+Nigeria,fugitive_emissions_mt,3.9087899880916424
+Nigeria,sub_region,3.689040269548414
+Nigeria,gdp_per_capita_ppp_usd,1.2085216451285887
+Nigeria,year,0.7474976193686004
+Nigeria,bunker_fuels_mt,0.419159033285448
+Nigeria,manufacturing_construction_mt,0.3925016201122526
+Nigeria,industrial_processes_mt,0.3420283717217035
+Nigeria,gdp_per_capita_usd,0.26486683775088976
+Nigeria,code,0.2542526200052862
+Nigeria,other_fuel_combustion_mt,0.20807865587986343
+Nigeria,building_mt,0.05534129556093983
+Nigeria,fugitive_imputed,0.0
+Republic of Congo,population,8.850722814161198
+Republic of Congo,transportation_mt,5.2159751604847235
+Republic of Congo,area_km2,3.287502086245213
+Republic of Congo,energy_mt,2.236055391638094
+Republic of Congo,total_co2_emission_excluding_lucf_mt,2.131223062373112
+Republic of Congo,land_use_change_and_forestry_mt,1.8245933837263146
+Republic of Congo,electricity_heat_mt,1.7570270757145652
+Republic of Congo,sub_region,0.8864614204900773
+Republic of Congo,building_mt,0.6353264365458775
+Republic of Congo,fugitive_emissions_mt,0.31508320419063235
+Republic of Congo,manufacturing_construction_mt,0.19030840959535303
+Republic of Congo,year,0.17049582345213596
+Republic of Congo,gdp_per_capita_ppp_usd,0.13436979898092127
+Republic of Congo,industrial_processes_mt,0.10566769063359667
+Republic of Congo,other_fuel_combustion_mt,0.07671196285210044
+Republic of Congo,bunker_fuels_mt,0.07380263276751066
+Republic of Congo,code,0.0536720648144031
+Republic of Congo,gdp_per_capita_usd,0.05097133108182637
+Republic of Congo,fugitive_imputed,0.0
+Rwanda,land_use_change_and_forestry_mt,9.811531520823294
+Rwanda,population,8.77357368651149
+Rwanda,transportation_mt,6.132391399083526
+Rwanda,area_km2,3.469928185124269
+Rwanda,energy_mt,3.1632292191453266
+Rwanda,total_co2_emission_excluding_lucf_mt,3.0549065217125553
+Rwanda,electricity_heat_mt,1.8402905029477505
+Rwanda,sub_region,0.9610864644003262
+Rwanda,fugitive_emissions_mt,0.8464749597595801
+Rwanda,building_mt,0.623990412138775
+Rwanda,code,0.24724391921522512
+Rwanda,industrial_processes_mt,0.2121701852792679
+Rwanda,gdp_per_capita_ppp_usd,0.16963928536598513
+Rwanda,manufacturing_construction_mt,0.16779420259758807
+Rwanda,other_fuel_combustion_mt,0.10918415427031201
+Rwanda,year,0.10819239121049085
+Rwanda,gdp_per_capita_usd,0.048723410199177884
+Rwanda,bunker_fuels_mt,0.02906190854452689
+Rwanda,fugitive_imputed,0.0
+Sao Tome and Principe,land_use_change_and_forestry_mt,10.176212742502171
+Sao Tome and Principe,population,9.709207918148037
+Sao Tome and Principe,transportation_mt,6.299204308422859
+Sao Tome and Principe,area_km2,3.463218687233681
+Sao Tome and Principe,total_co2_emission_excluding_lucf_mt,3.3830259924638177
+Sao Tome and Principe,energy_mt,3.246606442169012
+Sao Tome and Principe,electricity_heat_mt,1.909464025038513
+Sao Tome and Principe,sub_region,0.966103693848038
+Sao Tome and Principe,fugitive_emissions_mt,0.8743298327437454
+Sao Tome and Principe,building_mt,0.6570232542541904
+Sao Tome and Principe,manufacturing_construction_mt,0.2442336482075325
+Sao Tome and Principe,code,0.20769083419910658
+Sao Tome and Principe,industrial_processes_mt,0.16120477961982488
+Sao Tome and Principe,gdp_per_capita_ppp_usd,0.12574032403279525
+Sao Tome and Principe,other_fuel_combustion_mt,0.11473773956994782
+Sao Tome and Principe,year,0.10492439144129738
+Sao Tome and Principe,bunker_fuels_mt,0.07256726562010045
+Sao Tome and Principe,gdp_per_capita_usd,0.059872330360125646
+Sao Tome and Principe,fugitive_imputed,0.0
+Senegal,population,8.619532247070683
+Senegal,area_km2,3.722333543637005
+Senegal,land_use_change_and_forestry_mt,3.6831155637658957
+Senegal,total_co2_emission_excluding_lucf_mt,2.585121017260265
+Senegal,energy_mt,2.294791576105684
+Senegal,electricity_heat_mt,2.001431839000572
+Senegal,transportation_mt,0.9081688917788475
+Senegal,building_mt,0.869147181205749
+Senegal,fugitive_emissions_mt,0.7222235846160038
+Senegal,sub_region,0.6095688538148867
+Senegal,manufacturing_construction_mt,0.3765614031900016
+Senegal,code,0.1714745323124074
+Senegal,year,0.12966607484729367
+Senegal,other_fuel_combustion_mt,0.1289475699904248
+Senegal,industrial_processes_mt,0.11835622389775076
+Senegal,gdp_per_capita_usd,0.061293615314602146
+Senegal,bunker_fuels_mt,0.03729383419649669
+Senegal,gdp_per_capita_ppp_usd,0.015218738492602218
+Senegal,fugitive_imputed,0.0
+Seychelles,land_use_change_and_forestry_mt,10.357423541039953
+Seychelles,population,9.888066624038709
+Seychelles,transportation_mt,6.594045452092698
+Seychelles,area_km2,3.4829993872660197
+Seychelles,total_co2_emission_excluding_lucf_mt,3.4080679620125705
+Seychelles,energy_mt,3.285471754361685
+Seychelles,electricity_heat_mt,1.8504094165249763
+Seychelles,sub_region,0.9818622812622229
+Seychelles,fugitive_emissions_mt,0.8996451853599078
+Seychelles,building_mt,0.63177271018168
+Seychelles,code,0.39001486784415645
+Seychelles,gdp_per_capita_ppp_usd,0.25944240357224313
+Seychelles,manufacturing_construction_mt,0.23863747073768082
+Seychelles,industrial_processes_mt,0.1716944543583304
+Seychelles,year,0.10473077096515226
+Seychelles,other_fuel_combustion_mt,0.09948525782308366
+Seychelles,bunker_fuels_mt,0.060148369476773954
+Seychelles,gdp_per_capita_usd,0.015281927661497623
+Seychelles,fugitive_imputed,0.0
+Sierra Leone,population,9.500067403262848
+Sierra Leone,land_use_change_and_forestry_mt,8.08263066503985
+Sierra Leone,transportation_mt,6.221853323013392
+Sierra Leone,area_km2,3.418220707200201
+Sierra Leone,energy_mt,3.188630364954049
+Sierra Leone,total_co2_emission_excluding_lucf_mt,3.0639109943102785
+Sierra Leone,electricity_heat_mt,1.9863205418929997
+Sierra Leone,fugitive_emissions_mt,0.8147621178720389
+Sierra Leone,building_mt,0.7092363024247387
+Sierra Leone,code,0.2871154083184774
+Sierra Leone,gdp_per_capita_ppp_usd,0.24328323945997
+Sierra Leone,manufacturing_construction_mt,0.1856795230817344
+Sierra Leone,other_fuel_combustion_mt,0.15791585388934284
+Sierra Leone,year,0.13196378563149627
+Sierra Leone,industrial_processes_mt,0.10237598282420246
+Sierra Leone,bunker_fuels_mt,0.09208502885897663
+Sierra Leone,sub_region,0.09111819666413189
+Sierra Leone,gdp_per_capita_usd,0.050079182744425445
+Sierra Leone,fugitive_imputed,0.0
+Somalia,population,8.031615504783865
+Somalia,transportation_mt,5.325407241650428
+Somalia,land_use_change_and_forestry_mt,3.497762973264811
+Somalia,area_km2,3.3092462837465795
+Somalia,energy_mt,2.954372038536403
+Somalia,total_co2_emission_excluding_lucf_mt,2.8891054288205305
+Somalia,electricity_heat_mt,1.7628704160120012
+Somalia,sub_region,0.9546629460037427
+Somalia,fugitive_emissions_mt,0.665648050368618
+Somalia,building_mt,0.5680352381454364
+Somalia,gdp_per_capita_ppp_usd,0.2700513982745247
+Somalia,manufacturing_construction_mt,0.23527305433863452
+Somalia,industrial_processes_mt,0.16312979263555158
+Somalia,code,0.1526473157132083
+Somalia,year,0.08256935097539024
+Somalia,other_fuel_combustion_mt,0.0771226950188202
+Somalia,gdp_per_capita_usd,0.03826086177669671
+Somalia,bunker_fuels_mt,0.015420040003724959
+Somalia,fugitive_imputed,0.0
+South Africa,population,139.8207566201166
+South Africa,area_km2,117.65979632906645
+South Africa,transportation_mt,32.15549176054805
+South Africa,total_co2_emission_excluding_lucf_mt,31.348194061761408
+South Africa,energy_mt,26.21523735658273
+South Africa,electricity_heat_mt,16.74792243794124
+South Africa,building_mt,6.402222208602446
+South Africa,other_fuel_combustion_mt,4.400768980391713
+South Africa,gdp_per_capita_ppp_usd,3.6945822609840655
+South Africa,manufacturing_construction_mt,3.5791315914802664
+South Africa,code,2.3284956063578237
+South Africa,sub_region,2.1852609167354946
+South Africa,gdp_per_capita_usd,1.5532751912969267
+South Africa,land_use_change_and_forestry_mt,1.3106853863332677
+South Africa,year,0.9704307931053419
+South Africa,fugitive_emissions_mt,0.7514024391042161
+South Africa,bunker_fuels_mt,0.5256508917382962
+South Africa,industrial_processes_mt,0.21365375271694878
+South Africa,fugitive_imputed,0.0
+South Sudan,population,8.372752258591124
+South Sudan,transportation_mt,5.4009714778624405
+South Sudan,area_km2,3.3252773679400676
+South Sudan,energy_mt,3.0030118672572175
+South Sudan,total_co2_emission_excluding_lucf_mt,2.818022936634055
+South Sudan,electricity_heat_mt,1.8032647005180207
+South Sudan,sub_region,1.0442463543512106
+South Sudan,building_mt,0.8898432000239138
+South Sudan,fugitive_emissions_mt,0.6623738402245242
+South Sudan,land_use_change_and_forestry_mt,0.4155898838506012
+South Sudan,manufacturing_construction_mt,0.35659170502205445
+South Sudan,gdp_per_capita_ppp_usd,0.30248198919986863
+South Sudan,industrial_processes_mt,0.20956381883637124
+South Sudan,code,0.1523186675497679
+South Sudan,year,0.11124343829545941
+South Sudan,other_fuel_combustion_mt,0.07563916206566924
+South Sudan,gdp_per_capita_usd,0.05435932570931073
+South Sudan,bunker_fuels_mt,0.021892003830104537
+South Sudan,fugitive_imputed,0.0
+Sudan,population,26.894284850353614
+Sudan,area_km2,16.02030052924132
+Sudan,transportation_mt,10.635755940366815
+Sudan,land_use_change_and_forestry_mt,2.779274094067029
+Sudan,total_co2_emission_excluding_lucf_mt,2.1063746840933835
+Sudan,energy_mt,1.347813283440593
+Sudan,electricity_heat_mt,1.2460553724911507
+Sudan,building_mt,0.6706443424475704
+Sudan,fugitive_emissions_mt,0.5454453082283423
+Sudan,gdp_per_capita_usd,0.3750613141970196
+Sudan,year,0.29726285665185365
+Sudan,other_fuel_combustion_mt,0.2727158453189122
+Sudan,code,0.14138026060135414
+Sudan,industrial_processes_mt,0.09746060287993108
+Sudan,sub_region,0.09044907665786922
+Sudan,manufacturing_construction_mt,0.04621035833272951
+Sudan,bunker_fuels_mt,0.038686187551694125
+Sudan,gdp_per_capita_ppp_usd,0.02827837878863117
+Sudan,fugitive_imputed,0.0
+Tanzania,population,28.084053547549022
+Tanzania,land_use_change_and_forestry_mt,22.73484947242318
+Tanzania,area_km2,16.15167022593681
+Tanzania,sub_region,4.211797860984315
+Tanzania,code,2.3924312641863406
+Tanzania,total_co2_emission_excluding_lucf_mt,2.1964401114857406
+Tanzania,energy_mt,2.0052590529312724
+Tanzania,fugitive_emissions_mt,1.6298358121137426
+Tanzania,transportation_mt,1.1275738363966352
+Tanzania,building_mt,0.8429237456970199
+Tanzania,electricity_heat_mt,0.7519684528215719
+Tanzania,industrial_processes_mt,0.7232132503167487
+Tanzania,year,0.49075673953435706
+Tanzania,other_fuel_combustion_mt,0.34376424852678605
+Tanzania,manufacturing_construction_mt,0.25531975397550166
+Tanzania,gdp_per_capita_usd,0.06572654288490563
+Tanzania,bunker_fuels_mt,0.0176339019440123
+Tanzania,gdp_per_capita_ppp_usd,0.004479934965691352
+Tanzania,fugitive_imputed,0.0
+Togo,land_use_change_and_forestry_mt,9.885646887632447
+Togo,population,9.756566629426738
+Togo,transportation_mt,6.155316336494635
+Togo,area_km2,3.4054248018077278
+Togo,energy_mt,3.1312909843658665
+Togo,total_co2_emission_excluding_lucf_mt,3.0307693280697854
+Togo,electricity_heat_mt,1.827224266594629
+Togo,fugitive_emissions_mt,0.8294874874119705
+Togo,building_mt,0.6876686164181668
+Togo,code,0.44867454382946864
+Togo,gdp_per_capita_ppp_usd,0.17804371540908356
+Togo,manufacturing_construction_mt,0.17759081887827657
+Togo,other_fuel_combustion_mt,0.11423764149799354
+Togo,year,0.11235776394729517
+Togo,sub_region,0.07072566313005761
+Togo,industrial_processes_mt,0.05540689200484545
+Togo,gdp_per_capita_usd,0.039982254397984134
+Togo,bunker_fuels_mt,0.0047543888183493735
+Togo,fugitive_imputed,0.0
+Tunisia,population,9.233913313186067
+Tunisia,land_use_change_and_forestry_mt,8.23783823222819
+Tunisia,area_km2,3.493437374021781
+Tunisia,transportation_mt,3.3112427079721605
+Tunisia,manufacturing_construction_mt,2.8626850454780133
+Tunisia,total_co2_emission_excluding_lucf_mt,0.9306892549128634
+Tunisia,fugitive_emissions_mt,0.9215689806287416
+Tunisia,electricity_heat_mt,0.8014696617709286
+Tunisia,sub_region,0.8010281218069758
+Tunisia,energy_mt,0.7347613377632092
+Tunisia,code,0.43783636630115624
+Tunisia,industrial_processes_mt,0.28604959778526035
+Tunisia,gdp_per_capita_ppp_usd,0.24130129257685665
+Tunisia,building_mt,0.22150161316329256
+Tunisia,other_fuel_combustion_mt,0.22132668429072586
+Tunisia,bunker_fuels_mt,0.11161798901978272
+Tunisia,year,0.04285252231454156
+Tunisia,gdp_per_capita_usd,0.0395176203694757
+Tunisia,fugitive_imputed,0.0
+Uganda,population,6.53510082701336
+Uganda,area_km2,3.571789041985307
+Uganda,energy_mt,3.1077388877430763
+Uganda,total_co2_emission_excluding_lucf_mt,3.009640112965665
+Uganda,electricity_heat_mt,2.3365635316647047
+Uganda,transportation_mt,1.4872146049665933
+Uganda,building_mt,0.9573748453452375
+Uganda,fugitive_emissions_mt,0.739913776206716
+Uganda,sub_region,0.5035624721009223
+Uganda,code,0.4050424551370331
+Uganda,manufacturing_construction_mt,0.19049060721537292
+Uganda,other_fuel_combustion_mt,0.1651607585849418
+Uganda,year,0.12244674099894913
+Uganda,gdp_per_capita_ppp_usd,0.12120055118191014
+Uganda,land_use_change_and_forestry_mt,0.07607009036369466
+Uganda,industrial_processes_mt,0.0734183135486334
+Uganda,gdp_per_capita_usd,0.03972941589253651
+Uganda,bunker_fuels_mt,0.017099504796625902
+Uganda,fugitive_imputed,0.0
+Zambia,land_use_change_and_forestry_mt,16.719759410724315
+Zambia,population,6.638055204285389
+Zambia,area_km2,3.466824455749497
+Zambia,total_co2_emission_excluding_lucf_mt,2.490180385714712
+Zambia,energy_mt,2.3976880701662338
+Zambia,electricity_heat_mt,1.946104040730696
+Zambia,transportation_mt,1.197304408827793
+Zambia,building_mt,0.8280053069646495
+Zambia,sub_region,0.8126590730947131
+Zambia,fugitive_emissions_mt,0.7124508792618872
+Zambia,code,0.6576873383037795
+Zambia,gdp_per_capita_usd,0.5559783372517358
+Zambia,other_fuel_combustion_mt,0.37082609340494477
+Zambia,year,0.34309253007721735
+Zambia,manufacturing_construction_mt,0.17039508060935152
+Zambia,industrial_processes_mt,0.07202116221726708
+Zambia,gdp_per_capita_ppp_usd,0.05125428845139065
+Zambia,bunker_fuels_mt,0.03246955970198997
+Zambia,fugitive_imputed,0.0
+Zimbabwe,land_use_change_and_forestry_mt,47.093521898200464
+Zimbabwe,population,5.054933103146235
+Zimbabwe,transportation_mt,4.722965510140685
+Zimbabwe,code,3.6839705080480782
+Zimbabwe,area_km2,2.9730441191592214
+Zimbabwe,other_fuel_combustion_mt,2.357667692660932
+Zimbabwe,total_co2_emission_excluding_lucf_mt,2.0080639259826416
+Zimbabwe,energy_mt,1.7214605155080214
+Zimbabwe,electricity_heat_mt,0.8163576355529291
+Zimbabwe,sub_region,0.7487998406604675
+Zimbabwe,building_mt,0.666640254830404
+Zimbabwe,fugitive_emissions_mt,0.6049769749570016
+Zimbabwe,manufacturing_construction_mt,0.182387607596692
+Zimbabwe,industrial_processes_mt,0.14745040386238847
+Zimbabwe,year,0.1415006158278362
+Zimbabwe,gdp_per_capita_ppp_usd,0.1234351401345297
+Zimbabwe,gdp_per_capita_usd,0.09406713890322256
+Zimbabwe,bunker_fuels_mt,0.03540698990627031
+Zimbabwe,fugitive_imputed,0.0
