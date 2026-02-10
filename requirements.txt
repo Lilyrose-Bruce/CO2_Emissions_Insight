@@ -1,0 +1,13 @@
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+prefect==2.14.10
+scikit-learn
+streamlit
+plotly
+joblib
+shap
+transformers
+prophet
+python-dotenv

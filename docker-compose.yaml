@@ -1,0 +1,63 @@
+services:
+  postgres:
+    image: postgres:17.2
+    container_name: co2_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - "${POSTGRES_PORT}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      
+    networks:
+      - co2_network
+
+  etl:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: co2_etl
+    restart: on-failure
+    depends_on:
+      - postgres
+    env_file: .env
+    volumes:
+      - ./src:/app/src
+      - ./flows:/app/flows
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - DATABASE_URL=postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+    command: ["python","-m","flows.main_flow"]
+    networks:
+      - co2_network
+    
+  app:
+    build:
+     context: .
+     dockerfile: Dockerfile
+    container_name: co2_app
+    restart: unless-stopped
+    depends_on:
+      - postgres
+    env_file: .env
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./src:/app/src
+      - ./data:/app/data
+    environment:
+      - PYTHONPATH=app/src/utils
+    command: ["streamlit", "run", "src/co2insight/app/streamlit_app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    networks:
+      - co2_network
+
+volumes:
+  postgres_data:
+
+networks:
+  co2_network:
+    driver: bridge
